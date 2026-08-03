@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="aa56d96883224310458e3596feaad385" label="Werkstudent Profile" max_length="40" name="x_2187452_werkst_0_werkstudent_profile" type="collection">
+        <element label="University Name" max_length="40" name="university_name" type="string"/>
+        <element label="Employee" max_length="32" name="employee" reference="sys_user" type="reference"/>
+        <element label="Enrollment Expiry Date" max_length="40" name="enrollment_expiry_date" type="glide_date"/>
+        <element label="Currently Weekly Hours" max_length="40" name="currently_weekly_hours" type="integer"/>
+        <index name="index">
+            <element name="employee"/>
+        </index>
+    </element>
+</database>

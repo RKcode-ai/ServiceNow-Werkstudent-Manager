@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_widget">
+    <sp_widget action="INSERT_OR_UPDATE">
+        <category>custom</category>
+        <client_script><![CDATA[api.controller = function($scope, $http, spUtil) {
+    var c = this;
+    c.uploading = false;
+
+    c.uploadCertificate = function() {
+        var fileInput = document.getElementById('cert-upload');
+        var file = fileInput.files[0];
+
+        if (!file) {
+            spUtil.addErrorMessage("Please select a PDF file first.");
+            return;
+        }
+
+        c.uploading = true;
+        var fd = new FormData();
+        fd.append('table_name', c.data.table);
+        fd.append('table_sys_id', c.data.recordSysId);
+        fd.append('uploadFile', file);
+
+        $http.post('/api/now/attachment/upload', fd, {
+            transformRequest: angular.identity,
+            headers: {'Content-Type': undefined}
+        }).then(function(response) {
+            spUtil.addInfoMessage("Certificate uploaded successfully!");
+            c.uploading = false;
+            fileInput.value = ''; 
+        }, function(error) {
+            spUtil.addErrorMessage("Upload failed. Please contact IT.");
+            c.uploading = false;
+        });
+    };
+};]]></client_script>
+        <controller_as>c</controller_as>
+        <css/>
+        <data_table>sp_instance</data_table>
+        <demo_data/>
+        <description/>
+        <docs/>
+        <field_list/>
+        <has_preview>false</has_preview>
+        <id>werkstudent_upload</id>
+        <internal>false</internal>
+        <link><![CDATA[function link(scope, element, attrs, controller) {
+  
+}]]></link>
+        <name>Werkstudent Document Upload</name>
+        <option_schema/>
+        <public>false</public>
+        <roles/>
+        <script><![CDATA[(function() {
+    var userId = gs.getUserID();
+    var profileGR = new GlideRecord('x_2187452_werkst_0_werkstudent_profile'); 
+    profileGR.addQuery('employee', userId);
+    profileGR.query();
+    
+    if (profileGR.next()) {
+        data.hasProfile = true;
+        data.table = 'x_2187452_werkst_0_werkstudent_profile'; 
+        data.recordSysId = profileGR.getUniqueValue();
+        data.university = profileGR.getValue('university_name');
+        data.expiryDate = profileGR.getValue('enrollment_expiry_date');
+    } else {
+        data.hasProfile = false;
+    }
+})();]]></script>
+        <servicenow>false</servicenow>
+        <sys_class_name>sp_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-03 16:39:59</sys_created_on>
+        <sys_id>0ba629e883a24310458e3596feaad318</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Werkstudent Document Upload</sys_name>
+        <sys_package display_value="Werkstudent Manager" source="x_2187452_werkst_0">aec055ac83ee0310458e3596feaad303</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Werkstudent Manager">aec055ac83ee0310458e3596feaad303</sys_scope>
+        <sys_update_name>sp_widget_0ba629e883a24310458e3596feaad318</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-03 16:39:59</sys_updated_on>
+        <template><![CDATA[<div class="panel panel-default" ng-if="c.data.hasProfile">
+  <div class="panel-heading">
+    <h3 class="panel-title">Compliance Dashboard</h3>
+  </div>
+  <div class="panel-body">
+    <h4>Welcome, {{::user.name}}!</h4>
+    <p><strong>University:</strong> {{c.data.university}}</p>
+    <p><strong>Current Certificate Expires:</strong> {{c.data.expiryDate}}</p>
+    
+    <hr>
+    
+    <h5>Update Enrollment Certificate</h5>
+    
+    <div class="form-group">
+      <input type="file" id="cert-upload" accept="application/pdf" class="form-control" style="padding-bottom: 40px;">
+    </div>
+    
+    <button ng-click="c.uploadCertificate()" class="btn btn-primary" ng-disabled="c.uploading">
+      <span ng-if="!c.uploading">Upload Certificate</span>
+      <span ng-if="c.uploading">Uploading... <i class="fa fa-spinner fa-spin"></i></span>
+    </button>
+  </div>
+</div>
+
+<div class="alert alert-warning" ng-if="!c.data.hasProfile">
+  No Werkstudent profile found for your account. Please contact HR.
+</div>]]></template>
+    </sp_widget>
+</record_update>
