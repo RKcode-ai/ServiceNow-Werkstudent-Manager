@@ -1,0 +1,539 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=924000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Runs nightly to check for certificates expiring in 14 days.</description>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>enrollment_expiry_reminder</internal_name>
+        <label_cache>[{"name":"7cc5ee69-386e-4165-93c4-fd3ff3c36366.item.university_name","label":"2 - For Each➛Werkstudent Profile Record➛University Name","reference":"","reference_display":"University Name","type":"string","base_type":"string","parent_table_name":"x_2187452_werkst_0_werkstudent_profile","column_name":"university_name","usedInstances":{"0c446f15-c1fd-4718-8b23-999cfa412982":[null]}},{"name":"7cc5ee69-386e-4165-93c4-fd3ff3c36366.item.employee.first_name","label":"2 - For Each➛Werkstudent Profile Record➛Employee➛First name","reference":"","reference_display":"First name","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"first_name","usedInstances":{"0c446f15-c1fd-4718-8b23-999cfa412982":[null]}},{"name":"7cc5ee69-386e-4165-93c4-fd3ff3c36366.item.employee.email","label":"2 - For Each➛Werkstudent Profile Record➛Employee➛Email","reference":"","reference_display":"Email","type":"email","base_type":"email","parent_table_name":"sys_user","column_name":"email","usedInstances":{"0c446f15-c1fd-4718-8b23-999cfa412982":["ah_to"]}},{"name":"7cc5ee69-386e-4165-93c4-fd3ff3c36366.item","label":"2 - For Each➛Werkstudent Profile Record","reference":"x_2187452_werkst_0_werkstudent_profile","reference_display":"Werkstudent Profile","type":"reference","base_type":"reference","usedInstances":{"0c446f15-c1fd-4718-8b23-999cfa412982":["record"]},"attributes":{"pills_draggable_inside_block":"true","pills_draggable_outside_block":"false"}},{"name":"1fda4a21-fc1d-4fae-8338-f645c07939ea.Records","label":"1 - Look Up Records➛Werkstudent Profile Records","reference":"x_2187452_werkst_0_werkstudent_profile","reference_display":"Werkstudent Profile","type":"records","base_type":"records","usedInstances":{"7cc5ee69-386e-4165-93c4-fd3ff3c36366":["items"],"0c446f15-c1fd-4718-8b23-999cfa412982":[null]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
+        <master_snapshot>dd1461a483a24310458e3596feaad34e</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Enrollment Expiry Reminder</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>7d1461a483a24310458e3596feaad3c1</remote_trigger_id>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-03 16:08:05</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>2f8029ac83624310458e3596feaad33f</sys_id>
+        <sys_mod_count>13</sys_mod_count>
+        <sys_name>Enrollment Expiry Reminder</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Werkstudent Manager" source="x_2187452_werkst_0">aec055ac83ee0310458e3596feaad303</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Werkstudent Manager">aec055ac83ee0310458e3596feaad303</sys_scope>
+        <sys_update_name>sys_hub_flow_2f8029ac83624310458e3596feaad33f</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-03 16:23:32</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>9614a1a483a24310458e3596feaad371</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=2f8029ac83624310458e3596feaad33f"/>
+    <sys_variable_value action="delete_multiple" query="document_key=2f8029ac83624310458e3596feaad33f"/>
+    <sys_flow_timer_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <day_of_month>1</day_of_month>
+        <day_of_week/>
+        <name/>
+        <published_version/>
+        <run_period/>
+        <run_start>2026-08-03 16:23:31</run_start>
+        <sys_class_name>sys_flow_timer_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-03 16:23:31</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>7d1461a483a24310458e3596feaad3c1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="Werkstudent Manager">aec055ac83ee0310458e3596feaad303</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-03 16:23:31</sys_updated_on>
+        <time>1970-01-01 10:00:00</time>
+        <timer_type>11</timer_type>
+        <trigger_definition display_value="Daily">89142dc0c32222002841b63b12d3ae8a</trigger_definition>
+    </sys_flow_timer_trigger>
+    <sys_flow_trigger_auto_script action="delete_multiple" query="name=Trigger:7d1461a483a24310458e3596feaad3c1^sys_idNOT INb91461a483a24310458e3596feaad3c2"/>
+    <sys_flow_trigger_auto_script action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <advanced>false</advanced>
+        <business_calendar/>
+        <condition/>
+        <conditional>false</conditional>
+        <entered_run_end/>
+        <entered_run_start/>
+        <entered_time/>
+        <max_drift/>
+        <name>Trigger:7d1461a483a24310458e3596feaad3c1</name>
+        <offset/>
+        <offset_type>0</offset_type>
+        <repeat_every/>
+        <run_as display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</run_as>
+        <run_as_tz/>
+        <run_dayofmonth>1</run_dayofmonth>
+        <run_dayofweek/>
+        <run_daysofweek/>
+        <run_end/>
+        <run_month/>
+        <run_period/>
+        <run_start>2026-08-03 16:23:31</run_start>
+        <run_time>1970-01-01 10:00:00</run_time>
+        <run_type>daily</run_type>
+        <run_weekinmonth/>
+        <script><![CDATA[sn_flow_trigger.FlowTriggerAPI.fireTimerTrigger('7d1461a483a24310458e3596feaad3c1');]]></script>
+        <sys_class_name>sys_flow_trigger_auto_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-03 16:23:31</sys_created_on>
+        <sys_id>b91461a483a24310458e3596feaad3c2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Werkstudent Manager">aec055ac83ee0310458e3596feaad303</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-03 16:23:31</sys_updated_on>
+        <time_zone/>
+        <trigger display_value="">7d1461a483a24310458e3596feaad3c1</trigger>
+        <upgrade_safe>true</upgrade_safe>
+    </sys_flow_trigger_auto_script>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=2f8029ac83624310458e3596feaad33f"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=2f8029ac83624310458e3596feaad33f"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=2f8029ac83624310458e3596feaad33f^sys_idNOT IN2f8029ac83624310458e3596feaad344"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>2f8029ac83624310458e3596feaad33f</id>
+        <name>Enrollment Expiry Reminder</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-03 16:08:05</sys_created_on>
+        <sys_id>2f8029ac83624310458e3596feaad344</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-03 16:08:05</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=2f8029ac83624310458e3596feaad344"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=2f8029ac83624310458e3596feaad33f"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=2f8029ac83624310458e3596feaad33f"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=2f8029ac83624310458e3596feaad33f"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=2f8029ac83624310458e3596feaad33f^sys_idNOT INd5a0a1ec83624310458e3596feaad3a4"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Enrollment Expiry Reminder">2f8029ac83624310458e3596feaad33f</flow>
+        <generation_source/>
+        <name>Daily</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-03 16:08:29</sys_created_on>
+        <sys_id>d5a0a1ec83624310458e3596feaad3a4</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-03 16:23:29</sys_updated_on>
+        <trigger_definition display_value="Daily">89142dc0c32222002841b63b12d3ae8a</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/21SXU/cMBD8K8jP18i5owXyVqk6qQ8tUjnxglC0sTd3ltYfdZyDgPjvrBNzAlrLLzvrnZ0Z+e5ZEHRIohE7Y1GshHEJowPaTQEZ3ZPR2KalZ8FpSD5OoklxxJXoo7c7tIEg8eMeaGDQR41RNLWUK3EEGvFmGn5q5mIGBzazFr65y2V9dSG/yJrvmVw3UvLlrjoY0hGdaO7uVyJA5NmUmZ8/tUwm34A+R62k2qz5SLm+PK+7b5uuXusNIH5lwk9OP2pJ//H73gk+JnQa9cnmP2FEBH3taDq9OHCWi20Lj4N5wkIVsUcWr3BpnspWm4GjnBZYHbxReB2S8W5BEnRUZpSn0brfiwOuNfYwUrotgTIyDsyHIWvOKoqk/ubgH/68LdwaNxssTfIK6FRBStF0Y8IhJ46ElolaCyEYt29D9EczD7MWW82xVT35B146mL2rQGXhFUcE1ZbxHzN8C9FkF7+YhodfZvft3zHvXXwUxe1imh+UULYGqXyiQUUT0ndecHz7dS/3r/LalE3KAgAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>daily</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=2f8029ac83624310458e3596feaad33f^sys_idNOT IN10f0292c83624310458e3596feaad326,b732a5a083a24310458e3596feaad33d"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent display_value="Look Up Records">d1c56ec50b30030085c083eb37673a50</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Enrollment Expiry Reminder">2f8029ac83624310458e3596feaad33f</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-03 16:09:46</sys_created_on>
+        <sys_id>10f0292c83624310458e3596feaad326</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Werkstudent Manager">aec055ac83ee0310458e3596feaad303</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-03 16:23:29</sys_updated_on>
+        <ui_id>1fda4a21-fc1d-4fae-8338-f645c07939ea</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/9VXbU/bMBD+K1U+bVJUJX2j6zfEi4Q06AQV+8CY5SRO6+HameP0DfHfd46dtLQBSlc2+Faf73zP3T2P497cOzRyek43bnke9tvdA89rNj2v02mG2A+CZicMvKAVOK7D8ZiAp8IBI7CcYJbp9Qw1/O5Bq91AUyLvUoU8+yOLCFcokSKmeUBE04Th+bWN+750qn0rncIRZZEk3Ond3LpOgiUkVUQ6vfu1LTVPCGI4IAzOGmhMtQsN0N26nkfBm/XpBMUScXO0kJHG4rkOmSnCIwKpYsxS4jpjzCOshJyXFklw1OdsaRhRruBERzvPUrqA47ue9osJlBUSs1cukW2YMYcjQUPSTxQV3FgMULMpWDbmF6YA3WoS44ypotVgyVI4jyQaswZhEcVXIzG9LBKeUp6XZzeZCDErV1gpSYNMkVTPgjAy1tMd4yShfKinPKF5MGAZ14cMFvWYiSkkTemQ13GogdehRbh+Cvbj3HyNJdVVnMMxEAyAKINpI9P0VGQy78oEhSxL8w2JeWrOch7yXqHfmUZpqrb1IdMicEhDSRN1CAETYkt5cLeifNtbUiIUPKI6Z7rCe8KlYCzvApklVM4RFEcuT74eDs6uT35Wb//IIBf5hSfYIOsN0zpg7scDEeH5p8+bMnmrNLsJ7Wi1E9t2sTK4qrVWco9sVnL+3iQHcP+T6JTM3p/mXlKRKfgFKYUHz5KgvZx3KqRCpnMrWtqk/c4MPaWERY8+BVuAK4L7mmy1YP4UXkvQWOdY+yY0Pvw34V3SEwBFyPSbckZ5/kkGoPvhrff85fVljQf5+JeszW1ww26yF9eUqC12v2XzuRb83QJkEXgFiGoDg7ICeHG/Fsdb6jb3Rt1m43XUBeLc3Jfoy65VNLh4eenRFf4L7Y/X/YFdKwH+w21J/aPdcvqvzdnQOde02XyVOFeZZXaOnyDYnt91T4jNfUt1jyDU5kNGrGhKoyFRy+yFVyTUFLO7qn3LrlJDeXl//UZsPau9jr/UGWgASZLCqFYfiT48NjavB9815t1uhzOuyDBv3rYQi8hzPKtdlhgrgdsrgpY5LKdbe3x//YvPW9H4SvUU/f8Qf4p2pfDtHy5bwjvbDwAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=10f0292c83624310458e3596feaad326"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Enrollment Expiry Reminder">2f8029ac83624310458e3596feaad33f</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>7cc5ee69-386e-4165-93c4-fd3ff3c36366</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-03 16:15:29</sys_created_on>
+        <sys_id>b732a5a083a24310458e3596feaad33d</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Werkstudent Manager">aec055ac83ee0310458e3596feaad303</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-03 16:23:15</sys_updated_on>
+        <ui_id>0c446f15-c1fd-4718-8b23-999cfa412982</ui_id>
+        <updation_source/>
+        <values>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</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=b732a5a083a24310458e3596feaad33d"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=2f8029ac83624310458e3596feaad33f"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=2f8029ac83624310458e3596feaad33f^sys_idNOT IN8cf125e883624310458e3596feaad3c3"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">3904ad6483a24310458e3596feaad348</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Enrollment Expiry Reminder">2f8029ac83624310458e3596feaad33f</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="For Each">098e1dc5c3e232002841b63b12d3ae33</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-03 16:14:07</sys_created_on>
+        <sys_id>8cf125e883624310458e3596feaad3c3</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="Werkstudent Manager">aec055ac83ee0310458e3596feaad303</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-03 16:23:29</sys_updated_on>
+        <ui_id>7cc5ee69-386e-4165-93c4-fd3ff3c36366</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/51STW/bMAz9Lzonhj+yLM6twFCgh65AV/QyFAYtUYlQWdIkOaln+L+Pip1s6HEnm4/k43siR2b76PoYXuxdCOpg2P7n24opkzD6H5mBDtmeqYhdYCt2At2neBwLKWADZbGWvBDrjQRc76pqt5bbzReef62rGiF7Rm69CNNErUIFp2F4/X8GflRaeFxEOvCkLaJn+/FTKg4OGw0tahq0MFC/EhQWtZB1kde8KrdVmeflblO026otSlEBii3VXTsfFtOf3iCxU+hvvPRJKsp8xfAjohFIgyTogCvWgREQrR/YPvqeAI8gnowebhVHZSLRsVT7EdRv4i7yPBVKJEcc5+QtbJaHnGF+tIrjk4vKmhmJ0Oqlh1vdd+b7LD+tACX0Ol5XQEgfiA9d0pxULJLkj6M9P18H3itz8bckteWgbxHE6FXbRwxpDaixI6KmA+eUOTTO25O6NJOWLjtoCjKp7ZmGpnPLgCfhGT0RZPeEf7vAr+BVcvFINNQ8Xdw3v/o0d/axKG5m01QQuFcu3hHdCRdx01u615kpzIchkKtAA18S9nC98pQYaMmK/wudrX9PUv9i0x++y6rgLwMAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=2f8029ac83624310458e3596feaad33f^sys_idNOT IN29e3a92483a24310458e3596feaad344,69e3a92483a24310458e3596feaad343,6de3a92483a24310458e3596feaad344"/>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>2f8029ac83624310458e3596feaad33f</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{7cc5ee69-386e-4165-93c4-fd3ff3c36366.item.employee.first_name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-03 16:22:42</sys_created_on>
+        <sys_id>29e3a92483a24310458e3596feaad344</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Werkstudent Manager">aec055ac83ee0310458e3596feaad303</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-03 16:22:42</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>981bbf23-aa52-463f-a9a5-4a15de3fe2bc</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>2f8029ac83624310458e3596feaad33f</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{1fda4a21-fc1d-4fae-8338-f645c07939ea.Records}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-03 16:22:42</sys_created_on>
+        <sys_id>69e3a92483a24310458e3596feaad343</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Werkstudent Manager">aec055ac83ee0310458e3596feaad303</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-03 16:22:42</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>d196813b-aca7-4ad5-9411-f79e48a52759</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>2f8029ac83624310458e3596feaad33f</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{7cc5ee69-386e-4165-93c4-fd3ff3c36366.item.university_name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-03 16:22:42</sys_created_on>
+        <sys_id>6de3a92483a24310458e3596feaad344</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Werkstudent Manager">aec055ac83ee0310458e3596feaad303</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-03 16:22:42</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>4f100005-0473-4baa-a94a-8d9faec2dcde</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_flow_variable action="delete_multiple" query="model=2f8029ac83624310458e3596feaad33f"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_2f8029ac83624310458e3596feaad33f"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_2f8029ac83624310458e3596feaad33f"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Runs nightly to check for certificates expiring in 14 days.</description>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>enrollment_expiry_reminder</internal_name>
+        <label_cache>[{"name":"7cc5ee69-386e-4165-93c4-fd3ff3c36366.item.university_name","label":"2 - For Each➛Werkstudent Profile Record➛University Name","reference":"","reference_display":"University Name","type":"string","base_type":"string","parent_table_name":"x_2187452_werkst_0_werkstudent_profile","column_name":"university_name","usedInstances":{"0c446f15-c1fd-4718-8b23-999cfa412982":[null]}},{"name":"7cc5ee69-386e-4165-93c4-fd3ff3c36366.item.employee.first_name","label":"2 - For Each➛Werkstudent Profile Record➛Employee➛First name","reference":"","reference_display":"First name","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"first_name","usedInstances":{"0c446f15-c1fd-4718-8b23-999cfa412982":[null]}},{"name":"7cc5ee69-386e-4165-93c4-fd3ff3c36366.item.employee.email","label":"2 - For Each➛Werkstudent Profile Record➛Employee➛Email","reference":"","reference_display":"Email","type":"email","base_type":"email","parent_table_name":"sys_user","column_name":"email","usedInstances":{"0c446f15-c1fd-4718-8b23-999cfa412982":["ah_to"]}},{"name":"7cc5ee69-386e-4165-93c4-fd3ff3c36366.item","label":"2 - For Each➛Werkstudent Profile Record","reference":"x_2187452_werkst_0_werkstudent_profile","reference_display":"Werkstudent Profile","type":"reference","base_type":"reference","usedInstances":{"0c446f15-c1fd-4718-8b23-999cfa412982":["record"]},"attributes":{"pills_draggable_inside_block":"true","pills_draggable_outside_block":"false"}},{"name":"1fda4a21-fc1d-4fae-8338-f645c07939ea.Records","label":"1 - Look Up Records➛Werkstudent Profile Records","reference":"x_2187452_werkst_0_werkstudent_profile","reference_display":"Werkstudent Profile","type":"records","base_type":"records","usedInstances":{"7cc5ee69-386e-4165-93c4-fd3ff3c36366":["items"],"0c446f15-c1fd-4718-8b23-999cfa412982":[null]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
+        <master>true</master>
+        <name>Enrollment Expiry Reminder</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Enrollment Expiry Reminder">2f8029ac83624310458e3596feaad33f</parent_flow>
+        <remote_trigger_id/>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-03 16:23:30</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>dd1461a483a24310458e3596feaad34e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Werkstudent Manager">aec055ac83ee0310458e3596feaad303</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-03 16:23:30</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=dd1461a483a24310458e3596feaad34e"/>
+    <sys_variable_value action="delete_multiple" query="document_key=dd1461a483a24310458e3596feaad34e"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=dd1461a483a24310458e3596feaad34e"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=dd1461a483a24310458e3596feaad34e^sys_idNOT IN991461a483a24310458e3596feaad35d"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>dd1461a483a24310458e3596feaad34e</id>
+        <name>Enrollment Expiry Reminder</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-03 16:23:30</sys_created_on>
+        <sys_id>991461a483a24310458e3596feaad35d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-03 16:23:30</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=991461a483a24310458e3596feaad35d"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=dd1461a483a24310458e3596feaad34e"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=dd1461a483a24310458e3596feaad34e"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=dd1461a483a24310458e3596feaad34e"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=dd1461a483a24310458e3596feaad34e^sys_idNOT INa91461a483a24310458e3596feaad36f"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Enrollment Expiry Reminder">dd1461a483a24310458e3596feaad34e</flow>
+        <generation_source/>
+        <name>Daily</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-03 16:23:30</sys_created_on>
+        <sys_id>a91461a483a24310458e3596feaad36f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-03 16:23:30</sys_updated_on>
+        <trigger_definition display_value="Daily">89142dc0c32222002841b63b12d3ae8a</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/21SXU/cMBD8K8jP18i5owXyVqk6qQ8tUjnxglC0sTd3ltYfdZyDgPjvrBNzAlrLLzvrnZ0Z+e5ZEHRIohE7Y1GshHEJowPaTQEZ3ZPR2KalZ8FpSD5OoklxxJXoo7c7tIEg8eMeaGDQR41RNLWUK3EEGvFmGn5q5mIGBzazFr65y2V9dSG/yJrvmVw3UvLlrjoY0hGdaO7uVyJA5NmUmZ8/tUwm34A+R62k2qz5SLm+PK+7b5uuXusNIH5lwk9OP2pJ//H73gk+JnQa9cnmP2FEBH3taDq9OHCWi20Lj4N5wkIVsUcWr3BpnspWm4GjnBZYHbxReB2S8W5BEnRUZpSn0brfiwOuNfYwUrotgTIyDsyHIWvOKoqk/ubgH/68LdwaNxssTfIK6FRBStF0Y8IhJ46ElolaCyEYt29D9EczD7MWW82xVT35B146mL2rQGXhFUcE1ZbxHzN8C9FkF7+YhodfZvft3zHvXXwUxe1imh+UULYGqXyiQUUT0ndecHz7dS/3r/LalE3KAgAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>daily</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=dd1461a483a24310458e3596feaad34e^sys_idNOT IN151461a483a24310458e3596feaad36b,251461a483a24310458e3596feaad36e"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent display_value="Look Up Records">d1c56ec50b30030085c083eb37673a50</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>43400a1587003300663ca1bb36cb0b4b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Enrollment Expiry Reminder">dd1461a483a24310458e3596feaad34e</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-03 16:23:30</sys_created_on>
+        <sys_id>151461a483a24310458e3596feaad36b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Werkstudent Manager">aec055ac83ee0310458e3596feaad303</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-03 16:23:30</sys_updated_on>
+        <ui_id>1fda4a21-fc1d-4fae-8338-f645c07939ea</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VXW2/aMBT+KyhPm4RQwq2Mt6oXqVJbprbqHrrOchIHvBonsx0uRfz3HcfORZB2IIHUam/4XHy+c/x9jnlaOTR0hs4g6rou9nqDE9ftdFy33+8E2PP9Tj/wXb/rO02H4ymBSIV9RmA5wyzV6wVqe4OTbq+N5kS8SIVc+yMNCVcoEXFEs4SQyoTh5aPN+1EGNb4XQcGEslAQ7gyfnptOggUUVUQ4w9WGa1fUDPuEQeiDhb3RhVomxRJlPmO7rqY1bo0jFqGG4jYdslCEhwQwRJhJ0nSmmIdYxWJZWATB4Yiz0jChXMGOjg5eSPoKdQeujosIdBUQ4yuWyM7LmKNzrPC9EmmgUmFDg0lMAyLNPEIS4ZSps6rNBIwSRWNuUkzbJjtm6ZTfmnE4xQb58YAllQCCJLpRjdy2Ed1P4vldjvKS8mwm1sniALNihZUS1E+VxrNyCCNTzYgpThLKx5oZM5olA5Zpa8xg0YpYPIeiko55CwcaeAvmiluXYD/PzI9YUN3FDWwDyQCIMmAIMkco41Rko5yhgKUycwjMpdnLWTcduZRnDEtZdg4jR39SjdvMwXaMzNB0SiBook5hixmxza2bOwmn55aUC2IeUo1CVtRDuIgZy+ZCFgkVSwTtkruL69OHq8eLX/XunynUIr/xDBtkw7FsAeZR9BCHePnl67bYjlXmkHLNZpXL9aw6rLoBWuFu2a7rNrDC9Q4mXOjjM0kXin885e6vRTOCfwgyOHmXZL2STzIWCplZVhS5LZ69eb4DhJznI83Mhr98C5WleUQJC+u+T5fasfF9av+f36cPSXIAFCJzepQzyrPHBgA9Fvvd96/Ybxs8y+hVcj+zwW2/rQHcUHHjdW8l7AAnV8I91G48GDw1EPP7PqPM5l2fG60AOgcTQKd9GAGsijaLQdbMPH9f6tPM4191PN6MBwpWErx1ncD2quntW7O93hZwZy8FV8lmPOdvcO7AD9E3FNk85hUwgVRbDxn9ojkNx0SV1fOoMFZzzF7q/JZxKD+orL0jPGq778q275USBaUgQSQcXvVV68HzaPsO8ZrGvN8VsgOWfBw3eNG4K8DUIrTXCCidjLOzqd4jV4XVkrx7wAfjh/2S5odVq8H8zD7Ff8HDCeH5L3uMI5gYEQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=151461a483a24310458e3596feaad36b"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Enrollment Expiry Reminder">dd1461a483a24310458e3596feaad34e</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>7cc5ee69-386e-4165-93c4-fd3ff3c36366</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-03 16:23:30</sys_created_on>
+        <sys_id>251461a483a24310458e3596feaad36e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Werkstudent Manager">aec055ac83ee0310458e3596feaad303</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-03 16:23:30</sys_updated_on>
+        <ui_id>0c446f15-c1fd-4718-8b23-999cfa412982</ui_id>
+        <updation_source/>
+        <values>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</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=251461a483a24310458e3596feaad36e"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=dd1461a483a24310458e3596feaad34e"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=dd1461a483a24310458e3596feaad34e^sys_idNOT IN1d1461a483a24310458e3596feaad368"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">3904ad6483a24310458e3596feaad348</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Enrollment Expiry Reminder">dd1461a483a24310458e3596feaad34e</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="For Each">098e1dc5c3e232002841b63b12d3ae33</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-03 16:23:30</sys_created_on>
+        <sys_id>1d1461a483a24310458e3596feaad368</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-03 16:23:30</sys_updated_on>
+        <ui_id>7cc5ee69-386e-4165-93c4-fd3ff3c36366</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/51Ty27bMBD8F55lQQ/XtXwLEgQI0DaAE+RSBMaKXNpEKVIlKTuq4H/v0pKVIMecpB3uzs6MqIHZLrRd8M/2xnu1N2zz+zVhykSM3gdmoEG2YSpg41nCjqC7WA9DLgUsocgXkudisZSAi3VZrhdytfzGs+9VWSGkW+TWCX8+06hQvtXQv3ydgR+UFg4nkS040hbQsc3w6UgJWpBXQlZ5VvGyWJVFlhXrZV6vyjovRAkoVkSooUZNrQ+Tu09mQ9/G0o0SJuDHNLOdUXpEEUWWMHwLaATSegnaY8IaMAKCdT3bBNcR4BDEo9H93HFQJhAdi71vXv2jjXmWxUaJZIjjeDiXuynHEZZ3EOCJqHno3NTKD1Zx9GMUAiV0Otx+xMaGxzYoa8aRALW+TlvdNebXmASbCa6fjZDOkwhso9EoffIhnw72tL2qvFfmEsp0qC0HPVcQglN1F6KegaHGhoh2DbStMvtd6+xRXYZJS5PuNRWp1PZES+MVTYFH4SnlCuk94XcX+AWcii5+Eg0NnxPme3+rwft3LxTi7m8XlYzOJg+7MYY4wp1qww0tOOIk9/wab/3IPWfKlScJzxF7uP4r8aCnG6T4R+hk3Z8o/h07/wcsOyRodQMAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=dd1461a483a24310458e3596feaad34e^sys_idNOT IN211461a483a24310458e3596feaad370,6d1461a483a24310458e3596feaad36f,e11461a483a24310458e3596feaad370"/>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>dd1461a483a24310458e3596feaad34e</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{7cc5ee69-386e-4165-93c4-fd3ff3c36366.item.employee.first_name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-03 16:23:30</sys_created_on>
+        <sys_id>211461a483a24310458e3596feaad370</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Werkstudent Manager">aec055ac83ee0310458e3596feaad303</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-03 16:23:30</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>981bbf23-aa52-463f-a9a5-4a15de3fe2bc</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>dd1461a483a24310458e3596feaad34e</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{1fda4a21-fc1d-4fae-8338-f645c07939ea.Records}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-03 16:23:30</sys_created_on>
+        <sys_id>6d1461a483a24310458e3596feaad36f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Werkstudent Manager">aec055ac83ee0310458e3596feaad303</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-03 16:23:30</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>d196813b-aca7-4ad5-9411-f79e48a52759</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>dd1461a483a24310458e3596feaad34e</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{7cc5ee69-386e-4165-93c4-fd3ff3c36366.item.university_name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-03 16:23:30</sys_created_on>
+        <sys_id>e11461a483a24310458e3596feaad370</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Werkstudent Manager">aec055ac83ee0310458e3596feaad303</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-03 16:23:30</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>4f100005-0473-4baa-a94a-8d9faec2dcde</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_flow_variable action="delete_multiple" query="model=dd1461a483a24310458e3596feaad34e"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_dd1461a483a24310458e3596feaad34e"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_dd1461a483a24310458e3596feaad34e"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>2f8029ac83624310458e3596feaad33f</sys_id>
+        <latest_snapshot>dd1461a483a24310458e3596feaad34e</latest_snapshot>
+        <compiler_build/>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=2f8029ac83624310458e3596feaad33f^sys_idNOT IN791461a483a24310458e3596feaad3c8"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.RunAlways</binding_strategy>
+        <plan/>
+        <plan_id>2f8029ac83624310458e3596feaad33f</plan_id>
+        <snapshot>dd1461a483a24310458e3596feaad34e</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-03 16:23:32</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>791461a483a24310458e3596feaad3c8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-03 16:23:32</sys_updated_on>
+        <trigger display_value="">7d1461a483a24310458e3596feaad3c1</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=2f8029ac83624310458e3596feaad33f"/>
+</record_update>
